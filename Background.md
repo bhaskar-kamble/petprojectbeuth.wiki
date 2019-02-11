@@ -1,1 +1,1 @@
-This project grew out of my interest in creating animations as a tool to illustrate ideas in physics. An article on my blog on this subject can be found here[https://bhaskar-kamble.github.io/wavesandoscillations.html].
+This project grew out of my interest in creating animations as a tool to illustrate ideas in physics. An article on my blog on this subject can be found [here](https://bhaskar-kamble.github.io/wavesandoscillations.html).

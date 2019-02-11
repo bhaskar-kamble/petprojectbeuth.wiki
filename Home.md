@@ -9,4 +9,4 @@ This program enables you to animate the normal modes of a system of coupled harm
 
 1. UML diagrams
 
-There are given in the git repository (https://github.com/bhaskar-kamble/petprojectbeuth/tree/master/UML)
+    There are given in the git repository (https://github.com/bhaskar-kamble/petprojectbeuth/tree/master/UML)

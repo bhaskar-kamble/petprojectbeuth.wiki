@@ -28,3 +28,5 @@ This program enables you to animate the normal modes of a system of coupled harm
    https://travis-ci.com/bhaskar-kamble/petprojectbeuth
 
 6. **Functional Programming**
+
+   An example of functional programming is to be found in https://github.com/bhaskar-kamble/petprojectbeuth/tree/master/functionalprogramming

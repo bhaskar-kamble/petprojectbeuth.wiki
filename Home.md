@@ -1,1 +1,1 @@
-Welcome to the petprojectbeuth wiki!
+*Welcome to the petprojectbeuth wiki!*

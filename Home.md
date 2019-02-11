@@ -20,6 +20,7 @@ This program enables you to animate the normal modes of a system of coupled harm
    https://github.com/bhaskar-kamble/petprojectbeuth/wiki/Clean-Code-Development
 
 4. **Build Management** with any Build System as Ant, Maven, Gradle, etc.
+   https://github.com/bhaskar-kamble/petprojectbeuth/wiki/Build-Management
 
 5. **Continuous Delivery** (show me your pipeline in e.g. Jenkins and Travis-CI)
 

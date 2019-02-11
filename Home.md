@@ -13,10 +13,16 @@ This program enables you to animate the normal modes of a system of coupled harm
 
 2. **Metrics** (at least two. Sonarqube would be great)
 
+   A complete report can be found here: https://sonarcloud.io/dashboard?id=bhaskar-kamble_petprojectbeuth
+
 3. **Clean Code Development** (at least 5 points you can show me)
+
+   https://github.com/bhaskar-kamble/petprojectbeuth/wiki/Clean-Code-Development
 
 4. **Build Management** with any Build System as Ant, Maven, Gradle, etc.
 
 5. **Continuous Delivery** (show me your pipeline in e.g. Jenkins and Travis-CI)
 
-6. **Functional Programming** (prove that you have covered all functional definitions in your code as
+   https://travis-ci.com/bhaskar-kamble/petprojectbeuth
+
+6. **Functional Programming**

@@ -1,0 +1,1 @@
+An example of functional programming is to be found in https://github.com/bhaskar-kamble/petprojectbeuth/tree/master/functionalprogramming
